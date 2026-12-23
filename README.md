@@ -1,16 +1,24 @@
-## Hi there 👋
+![Nguyen Son · Software projects in C++, Qt and TypeScript](./header.svg)
 
-<!--
-**soncris3012/soncris3012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for practicing SQL and comparing computer vision models. I like interfaces that let someone run an experiment, inspect the result and see where it went wrong.
 
-Here are some ideas to get you started:
+### Try the SQL workbench
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Open the demo**](https://practice-sql2026.vercel.app/) · [Source and architecture](https://github.com/soncris3012/Practice_SQL2026)
+
+Choose a sample database, write a query and check it against one of **46 exercises**. The editor supports a subset of T-SQL through a translation layer that runs on SQLite WebAssembly in the browser.
+
+### Desktop projects
+
+| Project | What you can do with it |
+| --- | --- |
+| [**RGB–thermal matching**](https://github.com/soncris3012/rgbtir-match-bench-qt) | Compare feature matches across visible and thermal images with Qt 6 and OpenCV. |
+| [**EGM-Det evaluation**](https://github.com/soncris3012/Test-EGM-Det) | Inspect rotated detection boxes, measure precision and recall, and export results as CSV or PDF. |
+| [**Work management**](https://github.com/soncris3012/QuanLyCongTac) | Explore a database course project connecting a C++17 desktop interface to SQL Server. |
+
+<details>
+<summary>Giới thiệu bằng tiếng Việt</summary>
+
+Mình là Sơn. Nếu bạn đang học cơ sở dữ liệu, hãy thử [làm một bài SQL](https://practice-sql2026.vercel.app/) ngay trên trình duyệt. Nếu bạn quan tâm đến thị giác máy tính, hai dự án Qt ở trên cho phép đối chiếu ảnh thường với ảnh nhiệt và đánh giá kết quả phát hiện vật thể.
+
+</details>
