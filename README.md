@@ -6,7 +6,12 @@ I build tools for practicing SQL and comparing computer vision models. I like in
 
 [**Open the demo**](https://practice-sql2026.vercel.app/) · [Source and architecture](https://github.com/soncris3012/Practice_SQL2026)
 
-Choose a sample database, write a query and check it against one of **46 exercises**. The editor supports a subset of T-SQL through a translation layer that runs on SQLite WebAssembly in the browser.
+Choose a sample database, write a query and check it against the built-in exercises. The editor supports a subset of T-SQL through a translation layer that runs on SQLite WebAssembly in the browser.
+
+### Practice locally
+
+- [C++ arrays](https://github.com/soncris3012/Algorithm/tree/main/practice/arrays) — compile one solution at a time with C++17. Each file includes small assertions to check edge cases.
+- [Sales queries](https://github.com/soncris3012/Practice_SQL2026/tree/main/labs/sales) — try joins, aggregation and window functions on a self-contained SQLite fixture. Run `python3 labs/sales/verify.py` from the workbench repository to check all expected rows.
 
 ### Desktop projects
 
